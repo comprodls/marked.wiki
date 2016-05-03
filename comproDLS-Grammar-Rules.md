@@ -12,13 +12,20 @@ Example:
 ##### HTML Output
 
 ```
-<iframe src="https://www.youtube.com/watch?v=chiCqftYf4o" frameborder="0" allowfullscreen> </iframe>
+<iframe src="https://www.youtube.com/watch?v=chiCqftYf4o" frameborder="0" allowfullscreen>
+</iframe>
 ```
 ## Meta Tags
 
 ##### Markdown Grammar
 
 ```> - [meta] key:value```
+
+**Supported keys:values**
+ - tag-type:video
+ - tag-type:text
+
+Note: Type defaults to `text` for all other values if key is `tag-type` 
 
 Example: 
 ```> - [meta] tag-type:video```
