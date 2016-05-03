@@ -1,24 +1,24 @@
 Following are new grammar rules added by comproDLS
 
-# Youtube Videos
+## Youtube Videos
 
-## Markdown Grammar
+### Markdown Grammar
 
-## HTML Output
-
-
-# Meta Tags
-
-## Markdown Grammar
-
-## HTML Output
+### HTML Output
 
 
-# Interactive Code
+## Meta Tags
 
-## Markdown Grammar
+### Markdown Grammar
 
-## HTML Output
+### HTML Output
+
+
+## Interactive Code
+
+### Markdown Grammar
+
+### HTML Output
 
 
 
