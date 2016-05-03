@@ -2,23 +2,71 @@ Following are new grammar rules added by comproDLS
 
 ## Youtube Videos
 
-### Markdown Grammar
+##### Markdown Grammar
 
-### HTML Output
+```{video-youtube}{title} URL```
 
+Example: 
+```{video-youtube}{'Intro to Variables'} https://www.youtube.com/watch?v=chiCqftYf4o```
 
+##### HTML Output
+
+```
+<iframe src="https://www.youtube.com/watch?v=chiCqftYf4o" frameborder="0" allowfullscreen> </iframe>
+```
 ## Meta Tags
 
-### Markdown Grammar
+##### Markdown Grammar
 
-### HTML Output
+```> - [meta] key:value```
 
+Example: 
+```> - [meta] tag-type:video```
+
+##### HTML Output
+
+```
+<i class="fa fa-2x fa-play-circle-o"></i>
+```
 
 ## Interactive Code
 
-### Markdown Grammar
+##### Markdown Grammar
 
-### HTML Output
+    ``` language(optional)
+    [interactive]
+    /*rest of the code*/
+    ```
+ 
+Example:
+
+    ``` python
+    [interactive]
+    var = 100
+    if var > 50:
+        print "value greater than 50"
+        print var
+    else:
+        print "value less than 50"
+        print var
+    ```
+
+
+##### HTML Output
+
+```
+<pre code="code-interactive">
+  <code class="lang-python">
+    var = 100
+    if var > 50:
+        print "value greater than 50"
+        print var
+    else:
+        print "value less than 50"
+        print var
+  </code>
+</pre>
+```
 
 
 
