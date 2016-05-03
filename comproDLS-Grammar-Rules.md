@@ -1,6 +1,6 @@
 Following are new grammar rules added by comproDLS
 
-## Youtube Videos
+## 1. Youtube Videos
 
 ##### Markdown Grammar
 
@@ -15,7 +15,8 @@ Example:
 <iframe src="https://www.youtube.com/watch?v=chiCqftYf4o" frameborder="0" allowfullscreen>
 </iframe>
 ```
-## Meta Tags
+
+## 2. Meta Tags
 
 ##### Markdown Grammar
 
@@ -36,7 +37,7 @@ Example:
 <i class="fa fa-2x fa-play-circle-o"></i>
 ```
 
-## Interactive Code
+## 3. Interactive Code
 
 ##### Markdown Grammar
 
