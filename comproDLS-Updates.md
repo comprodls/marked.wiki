@@ -18,6 +18,20 @@ where `markdown_content` is a variable containing markdown string.
 
 ## 2. Open links in new tab
 
+Render external links with `target=_blank` attribute. 
+(No changes required)
+
+Example:
+
+```
+[courseware](http://courseware.comprodls.com)
+```
+
+Output:
+
+```
+<a href= "http://courseware.comprodls.com" target="_blank" title="courseware">click to open courseware</a>
+```
 
 ## 3. Grammar Updates
 
