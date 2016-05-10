@@ -96,3 +96,47 @@ $('.python_editor').pythonEditor({
   height : 500
 });
 ```
+
+## 4. Mathematical equations (MathML)
+Enables embedding of MathML equations. 
+
+**Markdown Grammer**
+```
+.......triple-backquote....
+[math]
+/*rest of the code*/
+.......triple-backquote....
+
+```
+ 
+**Example**
+
+``` 
+.......triple-backquote....
+[math]
+<math> 
+  <menclose notation="radical">
+    <mi> x </mi>
+    <mo> + </mo>
+    <mi> y </mi>
+  </menclose>
+</math>
+.......triple-backquote....
+```
+
+**HTML Translation**
+```html
+<div class="code-math">
+  <math> 
+     <menclose notation="radical">
+        <mi> x </mi>
+        <mo> + </mo>
+        <mi> y </mi>
+     </menclose>
+   </math>
+</div>
+```
+
+**Javascript Helper**
+
+Plugin - https://www.mathjax.org/
