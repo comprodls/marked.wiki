@@ -80,6 +80,7 @@ Enable embedding of interactive code (in-place) widgets.
 ```
 
 **Javascript Helper**
+Plugin - https://github.com/comprodls/libs-frontend-pythoneditor
 ```javascript
 $('.python_editor').pythonEditor({
   type : 'interactive',
