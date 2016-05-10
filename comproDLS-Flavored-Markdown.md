@@ -55,19 +55,19 @@ Enables embedding of interactive code (in-place) widgets.
 **Example**
 
 ``` python
-    [interactive]
-    var = 100
-    if var > 50:
-        print "value greater than 50"
-        print var
-    else:
-        print "value less than 50"
-        print var
+[interactive]
+var = 100
+if var > 50:
+   print "value greater than 50"
+   print var
+else:
+   print "value less than 50"
+   print var
 ```
 
 **HTML Translation**
 ```html
-<pre code="code-interactive">
+<pre class="code-interactive">
   <code class="lang-python">
     var = 100
     if var > 50:
