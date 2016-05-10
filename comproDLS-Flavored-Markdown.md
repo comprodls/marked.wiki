@@ -48,13 +48,17 @@ Enables embedding of interactive code (in-place) widgets.
 
 **Markdown Grammer**
 ```
+.......triple-backquote....
 [interactive]
 /*rest of the code*/
+.......triple-backquote....
+
 ```
  
 **Example**
 
 ``` python
+.......triple-backquote....
 [interactive]
 var = 100
 if var > 50:
@@ -63,6 +67,7 @@ if var > 50:
 else:
    print "value less than 50"
    print var
+.......triple-backquote....
 ```
 
 **HTML Translation**
