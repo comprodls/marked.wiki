@@ -1,4 +1,5 @@
-Following are new grammar rules added by comproDLS
+comproDLS Markdown is based on GFM (Github Flavored Markdown) and supports all the standard elements/markup in GFM. For details, examples and guides refer to https://guides.github.com/features/mastering-markdown/
+
 
 ## 1. Youtube Videos
 
@@ -75,7 +76,6 @@ Example:
   </code>
 </pre>
 ```
-
 
 
 
