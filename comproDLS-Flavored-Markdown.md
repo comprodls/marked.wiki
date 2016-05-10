@@ -2,23 +2,26 @@ comproDLS Markdown is based on GFM (Github Flavored Markdown) and supports all s
 
 The following sections document the additional markup elements added specifically for comproDLS.
 * Youtube videos
+* Metadata
 * Interactive code 
 * Equations (Mathml)
 
 
 
 ## 1. Youtube videos
-
+While youtube URLs can be added via standard GFM links ```[Video Title](http://youtube/link)```, this markup enables embedding of inline video widgets (in place). The grammar is a simple extension of GFM *link* markup.
 
 **Markdown Grammar**
-```{video-youtube}{title} URL```
+```{video-youtube}[Video Title](http://youtube/link)```
 
 **Example** 
 ```{video-youtube}{'Intro to Variables'} https://www.youtube.com/watch?v=chiCqftYf4o```
 
 **HTML Translation**
-```
-<iframe src="https://www.youtube.com/watch?v=chiCqftYf4o" frameborder="0" allowfullscreen>
+```html
+<iframe src="https://www.youtube.com/watch?v=chiCqftYf4o" 
+        frameborder="0" 
+        allowfullscreen>
 </iframe>
 ```
 
