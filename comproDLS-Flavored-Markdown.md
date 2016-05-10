@@ -48,8 +48,8 @@ Enables embedding of interactive code (in-place) widgets.
 
 **Markdown Grammer**
 ```
-    [interactive]
-    /*rest of the code*/
+[interactive]
+/*rest of the code*/
 ```
  
 **Example**
