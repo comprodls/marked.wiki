@@ -44,7 +44,7 @@ Note: Type defaults to `text` for all other values if key is `tag-type`
 ```
 
 ## 3. Interactive Code
-Enable embedding of interactive code (in-place) widgets. 
+Enables embedding of interactive code (in-place) widgets. 
 
 **Markdown Grammer**
 ```
@@ -53,7 +53,8 @@ Enable embedding of interactive code (in-place) widgets.
 ```
  
 **Example**
-    ``` python
+
+``` python
     [interactive]
     var = 100
     if var > 50:
@@ -62,7 +63,7 @@ Enable embedding of interactive code (in-place) widgets.
     else:
         print "value less than 50"
         print var
-    ```
+```
 
 **HTML Translation**
 ```html
