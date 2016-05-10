@@ -6,8 +6,6 @@ The following sections document the additional markup elements added specificall
 * Interactive code 
 * Equations (Mathml)
 
-
-
 ## 1. Youtube videos
 While youtube URLs can be added via standard GFM links ```[Video Title](http://youtube/link)```, this markup enables embedding of inline video widgets (in place). The new grammar is a simple extension of GFM *link* markup.
 
@@ -48,7 +46,7 @@ Note: Type defaults to `text` for all other values if key is `tag-type`
 ## 3. Interactive Code
 Enable embedding of interactive code (in-place) widgets. 
 
-**Markdown**
+**Markdown Grammer**
 ```
     [interactive]
     /*rest of the code*/
@@ -83,10 +81,10 @@ Enable embedding of interactive code (in-place) widgets.
 
 **Javascript Helper**
 ```javascript
-    $('.python_editor').pythonEditor({
-        type : 'interactive',
-        readOnly: true,
-        width : 600,
-        height : 500
-    });
+$('.python_editor').pythonEditor({
+  type : 'interactive',
+  readOnly: true,
+  width : 600,
+  height : 500
+});
 ```
