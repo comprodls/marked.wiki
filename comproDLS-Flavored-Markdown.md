@@ -1,17 +1,22 @@
-comproDLS Markdown is based on GFM (Github Flavored Markdown) and supports all the standard elements/markup in GFM. For details, examples and guides refer to https://guides.github.com/features/mastering-markdown/
+comproDLS Markdown is based on GFM (Github Flavored Markdown) and supports all standard elements/markup in GFM. For details, examples and guides refer to https://guides.github.com/features/mastering-markdown/. 
+
+The following sections document the additional markup elements added specifically for comproDLS.
+* Youtube videos
+* Interactive code 
+* Equations (Mathml)
 
 
-## 1. Youtube Videos
 
-##### Markdown Grammar
+## 1. Youtube videos
 
+
+**Markdown Grammar**
 ```{video-youtube}{title} URL```
 
-Example: 
+**Example** 
 ```{video-youtube}{'Intro to Variables'} https://www.youtube.com/watch?v=chiCqftYf4o```
 
-##### HTML Output
-
+**HTML Translation**
 ```
 <iframe src="https://www.youtube.com/watch?v=chiCqftYf4o" frameborder="0" allowfullscreen>
 </iframe>
