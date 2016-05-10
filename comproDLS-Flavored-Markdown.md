@@ -9,7 +9,7 @@ The following sections document the additional markup elements added specificall
 
 
 ## 1. Youtube videos
-While youtube URLs can be added via standard GFM links ```[Video Title](http://youtube/link)```, this markup enables embedding of inline video widgets (in place). The grammar is a simple extension of GFM *link* markup.
+While youtube URLs can be added via standard GFM links ```[Video Title](http://youtube/link)```, this markup enables embedding of inline video widgets (in place). The new grammar is a simple extension of GFM *link* markup.
 
 **Markdown Grammar**
 ```{video-youtube}[Video Title](http://youtube/link)```
@@ -25,38 +25,36 @@ While youtube URLs can be added via standard GFM links ```[Video Title](http://y
 </iframe>
 ```
 
-## 2. Meta Tags
+## 2. Metadata
+Allows comproDLS metadata tags to be embedded inline. These tags processed during run time to apply special rules. The new grammar is a simple extension of GFM *quote* markup.
 
-##### Markdown Grammar
-
+**Markdown Grammar**
 ```> - [meta] key:value```
 
-**Supported keys:values**
+Supported keys:values
  - tag-type:video
  - tag-type:text
 
 Note: Type defaults to `text` for all other values if key is `tag-type` 
 
-Example: 
+**Example** 
 ```> - [meta] tag-type:video```
 
-##### HTML Output
-
-```
+**HTML translation**
+```html
 <i class="fa fa-2x fa-play-circle-o"></i>
 ```
 
 ## 3. Interactive Code
+Enable embedding of interactive code (in-place) widgets. 
 
-##### Markdown Grammar
-
-    ``` language(optional)
+**Markdown**
+```
     [interactive]
     /*rest of the code*/
-    ```
+```
  
-Example:
-
+**Example**
     ``` python
     [interactive]
     var = 100
@@ -68,10 +66,8 @@ Example:
         print var
     ```
 
-
-##### HTML Output
-
-```
+**HTML Translation**
+```html
 <pre code="code-interactive">
   <code class="lang-python">
     var = 100
@@ -85,6 +81,12 @@ Example:
 </pre>
 ```
 
-
-
-
+**Javascript Helper**
+```javascript
+    $('.python_editor').pythonEditor({
+        type : 'interactive',
+        readOnly: true,
+        width : 600,
+        height : 500
+    });
+```
