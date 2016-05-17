@@ -169,3 +169,37 @@ https://www.youtube.com/watch?v=chiCqftYf4o
   </div>
 </div>
 ```
+
+## 6. SVG
+Enables embedding of SVG images. 
+
+**Markdown Grammer**
+```
+.......triple-backquote....
+[svg]
+/*rest of the code*/
+.......triple-backquote....
+
+```
+ 
+**Example**
+
+``` 
+.......triple-backquote....
+[svg]
+<svg height="100" width="100">
+  <circle cx="50" cy="50" r="40" stroke="black" stroke-width="3" fill="red" />
+  Sorry, your browser does not support inline SVG.  
+</svg>
+.......triple-backquote....
+```
+
+**HTML Translation**
+```html
+<div class="code-svg">
+  <svg height="100" width="100">
+    <circle cx="50" cy="50" r="40" stroke="black" stroke-width="3" fill="red" />
+      Sorry, your browser does not support inline SVG.  
+  </svg>
+</div>
+```
