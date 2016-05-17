@@ -140,3 +140,32 @@ Enables embedding of MathML equations.
 **Javascript Helper**
 
 Plugin - https://www.mathjax.org/
+
+## 5. Youtube videos (verison-2)
+While youtube video widgets can be added via [**rule 1**](https://github.com/comprodls/marked/wiki/comproDLS-Flavored-Markdown#1-youtube-videos) mentioned above, this markup enables embedding of inline video widgets in structured format. The new grammar is a simple extension of above mentioned rule.
+
+**Markdown Grammar**
+```{video-youtube} {Video Title} {Video Description} http://youtube/link```
+
+**Example** 
+```
+{video-youtube}{Intro to Variables}
+{All JavaScript variables must be identified with unique names. These unique names are called identifiers. Identifiers can be short names (like x and y), or more descriptive names (age, sum, totalVolume). The general rules for constructing names for variables (unique identifiers) are: Names can contain letters, digits, underscores, and dollar signs. Names must begin with a letter. Names can also begin with $ and _ (but we will not use it in this tutorial). Names are case sensitive (y and Y are different variables). Reserved words (like JavaScript keywords) cannot be used as names}
+https://www.youtube.com/watch?v=chiCqftYf4o
+```
+
+**HTML Translation**
+```html
+<div class="media-container">
+  <div class="video-title">Intro to Variables</div>
+  <div class="video-container">
+     <iframe src="https://www.youtube.com/watch?v=chiCqftYf4o" 
+             frameborder="0" 
+             allowfullscreen>
+     </iframe>
+  </div>
+  <div class="video-description">
+      All JavaScript variables must be identified with unique names. These unique names are called identifiers. Identifiers can be short names (like x and y), or more descriptive names (age, sum, totalVolume). The general rules for constructing names for variables (unique identifiers) are: Names can contain letters, digits, underscores, and dollar signs. Names must begin with a letter. Names can also begin with $ and _ (but we will not use it in this tutorial). Names are case sensitive (y and Y are different variables). Reserved words (like JavaScript keywords) cannot be used as names
+  </div>
+</div>
+```
