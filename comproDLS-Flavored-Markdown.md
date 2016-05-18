@@ -10,7 +10,7 @@ The following sections document the additional markup elements added specificall
 While youtube URLs can be added via standard GFM links ```[Video Title](http://youtube/link)```, this markup enables embedding of inline video widgets (in place). The new grammar is a simple extension of GFM *link* markup.
 
 **Markdown Grammar**
-```{video-youtube}[Video Title](http://youtube/link)```
+```{video-youtube}{Video Title} http://youtube/link```
 
 **Example** 
 ```{video-youtube}{'Intro to Variables'} https://www.youtube.com/watch?v=chiCqftYf4o```
