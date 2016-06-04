@@ -124,19 +124,6 @@ Enables embedding of Mathematical equations using MathML, LaTex or AsciiMath mat
 .......triple-backquote....
 ```
 
-**HTML Translation**
-```html
-<div class="code-math">
-  <math> 
-     <menclose notation="radical">
-        <mi> x </mi>
-        <mo> + </mo>
-        <mi> y </mi>
-     </menclose>
-   </math>
-</div>
-```
-
 **Example: Ascii-Math**
 
 ``` 
