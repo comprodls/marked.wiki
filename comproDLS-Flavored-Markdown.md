@@ -97,7 +97,7 @@ $('.python_editor').pythonEditor({
 });
 ```
 
-## 4. Mathematical equations (MathML)
+## 4. Mathematical equations (MathML/Latex/Ascii-Math)
 Enables embedding of Mathematical equations using MathML, LaTex or AsciiMath mathematical markup languages. 
 
 **Markdown Grammer**
@@ -109,7 +109,7 @@ Enables embedding of Mathematical equations using MathML, LaTex or AsciiMath mat
 
 ```
  
-**Example**
+**Example: MathML**
 
 ``` 
 .......triple-backquote....
@@ -136,6 +136,27 @@ Enables embedding of Mathematical equations using MathML, LaTex or AsciiMath mat
    </math>
 </div>
 ```
+
+**Example: Ascii-Math**
+
+``` 
+.......triple-backquote....
+[math]
+`x=(-b +- sqrt(b^2 – 4ac))/(2a)`
+.......triple-backquote....
+```
+
+**Example: Latex**
+
+``` 
+.......triple-backquote....
+[math]
+$$x=\frac{1+y}{1+2z^2}$$
+
+$$\int_0^\infty e^{-x^2} dx=\frac{\sqrt{\pi}}{2}$$
+.......triple-backquote....
+```
+
 
 **Javascript Helper**
 
