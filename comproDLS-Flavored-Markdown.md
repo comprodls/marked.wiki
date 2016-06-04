@@ -98,7 +98,7 @@ $('.python_editor').pythonEditor({
 ```
 
 ## 4. Mathematical equations (MathML)
-Enables embedding of MathML equations. 
+Enables embedding of Mathematical equations using MathML, LaTex or AsciiMath mathematical markup languages. 
 
 **Markdown Grammer**
 ```
