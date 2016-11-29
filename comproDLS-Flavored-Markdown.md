@@ -149,7 +149,7 @@ $$\int_0^\infty e^{-x^2} dx=\frac{\sqrt{\pi}}{2}$$
 
 Plugin - https://www.mathjax.org/
 
-## 5. Cosmatt Widgets
+## 5. Cosmatt Widgets (Generic)
 Enables embedding of Cosmatt interactive widgets. 
 
 **Markdown Grammer**
@@ -166,15 +166,21 @@ Enables embedding of Cosmatt interactive widgets.
 .......triple-backquote....
 [cosmatt-widget]
 {
-    "moveTime": 10,
-    "moveDistance" : 20
+    "type" : "motion-profile",    
+    "options" : {
+       "data" : {
+          "moveDistance": 29,    
+          "profileIndex": 1
+       } 
+    }
 }
 .......triple-backquote....	
 ```
 
 **HTML Translation**
 ```html
-<div class="cosmatt-widget" data-cosmatt-widget='{"moveTime": 10,"moveDistance" : 20}'>
+<div class="cosmatt-widget" 
+   data-cosmatt-widget='{"type" : "motion-profile", "options" : {"data" : {"moveDistance": 29, "profileIndex": 1}}}'>
 </div>
 ```
 
@@ -182,8 +188,13 @@ Enables embedding of Cosmatt interactive widgets.
 
 Plugin - https://github.com/comprodls/libs-frontend-cosmatt
 ```javascript
-$('.cosmatt-widget').motionProfile({
-  "moveTime": 10,
-   "moveDistance" : 20
-});
+$(".cosmatt-widget").cosmattWidget({
+           "type" : "motion-profile"    
+           "options" : {
+               "data" : {
+                     moveDistance: 29,    
+                     profileIndex: 1
+               } 
+            }
+        });
 ```
