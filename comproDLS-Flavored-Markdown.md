@@ -148,3 +148,31 @@ $$\int_0^\infty e^{-x^2} dx=\frac{\sqrt{\pi}}{2}$$
 **Javascript Helper**
 
 Plugin - https://www.mathjax.org/
+
+## 5. Cosmatt Interactive Graphs
+Enables embedding of Cosmatt interactive graphs. 
+
+**Markdown Grammer**
+```
+.......triple-backquote....
+[cosmatt-interactive]
+/* Input JSON */
+.......triple-backquote....
+
+```
+ 
+**Example**
+
+``` 
+.......triple-backquote....
+[cosmatt-interactive]
+{
+    "moveTime": 10,
+    "moveDistance" : 20
+}
+.......triple-backquote....	
+```
+
+**Javascript Helper**
+
+Plugin - https://github.com/comprodls/libs-frontend-cosmatt
