@@ -189,12 +189,12 @@ Enables embedding of Cosmatt interactive widgets.
 Plugin - https://github.com/comprodls/libs-frontend-cosmatt
 ```javascript
 $(".cosmatt-widget").cosmattWidget({
-           "type" : "motion-profile"    
-           "options" : {
-               "data" : {
-                     moveDistance: 29,    
-                     profileIndex: 1
-               } 
-            }
-        });
+    "type" : "motion-profile"    
+    "options" : {
+        "data" : {
+            "moveDistance": 29,    
+            "profileIndex": 1
+        } 
+    }
+});
 ```
