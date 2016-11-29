@@ -149,7 +149,7 @@ $$\int_0^\infty e^{-x^2} dx=\frac{\sqrt{\pi}}{2}$$
 
 Plugin - https://www.mathjax.org/
 
-## 6. Cosmatt Motion Profile Widget
+## 5. Cosmatt Motion Profile Widget
 Enables embedding of Cosmatt Motion Profile widget. 
 
 **Markdown Grammer**
