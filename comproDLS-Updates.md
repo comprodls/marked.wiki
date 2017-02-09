@@ -11,7 +11,7 @@ marked(markdown_content,options)
 
 Example:
 ```
-marked(markdown_content, {'basePath': 'http://http://courseware.comprodls.com'})
+marked(markdown_content, {'basePath': 'http://courseware.comprodls.com'})
 ```
 
 where `markdown_content` is a variable containing markdown string.
