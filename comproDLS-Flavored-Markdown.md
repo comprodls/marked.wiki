@@ -198,3 +198,43 @@ $(".cosmatt-widget").cosmattWidget({
     }
 });
 ```
+
+## 6. DLS Embedded Videos
+
+Enables embedding of DLS videos inside MD. 
+
+**Markdown Grammer**
+```
+.......triple-backquote....
+[dls-embed-video]
+{
+    "itemcode" : "my-item-code" //DLS Item code of the Video
+}
+.......triple-backquote....
+
+```
+ 
+**Example**
+``` 
+.......triple-backquote....
+[dls-embed-video]
+{
+    "itemcode" : "Week_1/Understanding_Javascript_video"
+}
+.......triple-backquote....
+	
+```
+
+**HTML Translation**
+```html
+<dls-embed-video data-item-type="video" data-item-code="Week_1/Understanding_Javascript_video" ></dls-embed-video>
+```
+
+**Javascript Helper**
+
+Plugin - https://github.com/comprodls/libs-frontend-embed
+```javascript
+//Todo - Get itemcode information/data from product API and init this object
+var embeddedItemCodes = {};
+$("dls-embed-video").setup({embeddedItemCodes : embeddedItemCodes );
+```
