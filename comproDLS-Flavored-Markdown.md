@@ -199,7 +199,7 @@ $(".cosmatt-widget").cosmattWidget({
 });
 ```
 
-## 6. DLS Embedded Videos
+## 6. DLS Embedded Items
 
 Enables embedding of DLS resources (videos, assessments etc.) inside MD.
 
