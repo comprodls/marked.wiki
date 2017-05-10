@@ -201,13 +201,14 @@ $(".cosmatt-widget").cosmattWidget({
 
 ## 6. DLS Embedded Videos
 
-Enables embedding of DLS videos inside MD. 
+Enables embedding of DLS resources (videos, assessments etc.) inside MD.
 
 **Markdown Grammer**
 ```
 .......triple-backquote....
-[dls-embed-video]
+[dls-embed]
 {
+    "itemtype" : "my-item-type" // possible values are video, assessment
     "itemcode" : "my-item-code" //DLS Item code of the Video
 }
 .......triple-backquote....
@@ -217,8 +218,9 @@ Enables embedding of DLS videos inside MD.
 **Example**
 ``` 
 .......triple-backquote....
-[dls-embed-video]
+[dls-embed]
 {
+    "itemtype" : "video" 
     "itemcode" : "Week_1/Understanding_Javascript_video"
 }
 .......triple-backquote....
@@ -227,7 +229,7 @@ Enables embedding of DLS videos inside MD.
 
 **HTML Translation**
 ```html
-<dls-embed-video data-item-type="video" data-item-code="Week_1/Understanding_Javascript_video" ></dls-embed-video>
+<dls-embed data-item-type="video" data-item-code="Week_1/Understanding_Javascript_video" ></dls-embed>
 ```
 
 **Javascript Helper**
