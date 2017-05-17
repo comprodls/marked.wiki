@@ -1,1 +1,0 @@
-This page should detail browser support.
