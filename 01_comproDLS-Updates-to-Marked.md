@@ -19,7 +19,7 @@ This basepath will be appended/prefixed to all the Relative Image References. Fo
 
 
 ```
-![Courseware logo](/images/logo.png) //Markdown grammar inside `markdown_content` string
+![Courseware logo](/images/logo.png) //This is sample grammar inside `markdown_content` string
 ```
 
 
