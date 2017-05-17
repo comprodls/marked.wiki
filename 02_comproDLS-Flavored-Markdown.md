@@ -1,11 +1,11 @@
 comproDLS Markdown is based on GFM (Github Flavored Markdown) and supports all standard elements/markup in GFM. For details, examples and guides refer to https://guides.github.com/features/mastering-markdown/. 
 
 The following sections document the additional markup elements added specifically for comproDLS.
-* [Youtube videos](https://github.com/comprodls/marked/wiki/comproDLS-Flavored-Markdown#1-youtube-videos)
-* [Metadata](https://github.com/comprodls/marked/wiki/comproDLS-Flavored-Markdown#2-metadata)
-* [Interactive code](https://github.com/comprodls/marked/wiki/comproDLS-Flavored-Markdown#3-interactive-code)
-* [Mathematical Equations](https://github.com/comprodls/marked/wiki/comproDLS-Flavored-Markdown#4-mathematical-equations-mathmllatexascii-math)
-* [Cosmatt Widgets](https://github.com/comprodls/marked/wiki/comproDLS-Flavored-Markdown#5-cosmatt-widgets)
+* [Youtube videos](https://github.com/comprodls/marked/wiki/02_comproDLS-Flavored-Markdown#1-youtube-videos)
+* [Metadata](https://github.com/comprodls/marked/wiki/02_comproDLS-Flavored-Markdown#2-metadata)
+* [Interactive code](https://github.com/comprodls/marked/wiki/02_comproDLS-Flavored-Markdown#3-interactive-code)
+* [Mathematical Equations](https://github.com/comprodls/marked/wiki/02_comproDLS-Flavored-Markdown#4-mathematical-equations-mathmllatexascii-math)
+* [Cosmatt Widgets](https://github.com/comprodls/marked/wiki/02_comproDLS-Flavored-Markdown#5-cosmatt-widgets)
 
 ## 1. Youtube videos
 While youtube URL Links can be added via standard GFM link grammar ```[Video Title](http://youtube/link)```, this new markup enables embedding of inline video widgets (in place). The new grammar is a simple extension of GFM *link* markup.
