@@ -1,7 +1,8 @@
 ## 1. New Basepath option
 
-Initialize/Call the `marked` function with `basepath` in options.
+Initialize/Call the `marked` function with `basepath` in options. 
 
+**Usage**:
 ```
 var options = {
     'basepath': URL
@@ -9,25 +10,30 @@ var options = {
 marked(markdown_content,options)
 ```
 
-Example:
+**Usage Example**:
 ```
 marked(markdown_content, {'basePath': 'http://courseware.comprodls.com'})
 ```
 
-where `markdown_content` is a variable containing markdown string.
+This basepath will be appended/prefixed to all the Relative Image References. For example, the image path in the following image reference will be resolved to "http://courseware.comprodls.com/images/logo.png".
+
+
+```
+![Courseware logo](/images/logo.png) //Markdown grammar inside `markdown_content` string
+```
+
 
 ## 2. Open links in new tab
 
-Render external links with `target=_blank` attribute. 
-(No changes required)
+All the external links in markdown grammar/content will open in new window (i.e `target=_blank` attribute is added in HTML translation)
 
-Example:
+**Example**:
 
 ```
 [courseware](http://courseware.comprodls.com)
 ```
 
-Output:
+**Output**:
 
 ```
 <a href= "http://courseware.comprodls.com" target="_blank" title="courseware">click to open courseware</a>
@@ -35,4 +41,4 @@ Output:
 
 ## 3. Grammar Updates
 
-Note: Please refer [Grammar wiki](https://github.com/comprodls/marked/wiki/comproDLS-Grammar-Rules) for updated grammar rules.
+Note: Please refer [Grammar wiki](https://github.com/comprodls/marked/wiki/comproDLS-Flavored-Markdown) for updated grammar rules.
