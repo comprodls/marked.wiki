@@ -1,13 +1,14 @@
 comproDLS Markdown is based on GFM (Github Flavored Markdown) and supports all standard elements/markup in GFM. For details, examples and guides refer to https://guides.github.com/features/mastering-markdown/. 
 
 The following sections document the additional markup elements added specifically for comproDLS.
-* Youtube videos
-* Metadata
-* Interactive code 
-* Equations (Mathml)
+* [Youtube videos](https://github.com/comprodls/marked/wiki/comproDLS-Flavored-Markdown#1-youtube-videos)
+* [Metadata](https://github.com/comprodls/marked/wiki/comproDLS-Flavored-Markdown#2-metadata)
+* [Interactive code](https://github.com/comprodls/marked/wiki/comproDLS-Flavored-Markdown#3-interactive-code)
+* [Mathematical Equations](https://github.com/comprodls/marked/wiki/comproDLS-Flavored-Markdown#4-mathematical-equations-mathmllatexascii-math)
+* [Cosmatt Widgets](https://github.com/comprodls/marked/wiki/comproDLS-Flavored-Markdown#5-cosmatt-widgets)
 
 ## 1. Youtube videos
-While youtube URLs can be added via standard GFM links ```[Video Title](http://youtube/link)```, this markup enables embedding of inline video widgets (in place). The new grammar is a simple extension of GFM *link* markup.
+While youtube URL Links can be added via standard GFM link grammar ```[Video Title](http://youtube/link)```, this new markup enables embedding of inline video widgets (in place). The new grammar is a simple extension of GFM *link* markup.
 
 **Markdown Grammar**
 ```{video-youtube} http://youtube/link```
@@ -24,7 +25,7 @@ While youtube URLs can be added via standard GFM links ```[Video Title](http://y
 ```
 
 ## 2. Metadata
-Allows comproDLS metadata tags to be embedded inline. These tags processed during run time to apply special rules. The new grammar is a simple extension of GFM *quote* markup.
+Allows comproDLS metadata tags to be embedded inline. These tags are processed during run time to apply special rules e.g displaying resource specific icons(video icon, html icon) at the top. The new grammar is a simple extension of GFM *quote* markup.
 
 **Markdown Grammar**
 ```> - [meta] key:value```
@@ -32,8 +33,6 @@ Allows comproDLS metadata tags to be embedded inline. These tags processed durin
 Supported keys:values
  - tag-type:video
  - tag-type:text
-
-Note: Type defaults to `text` for all other values if key is `tag-type` 
 
 **Example** 
 ```> - [meta] tag-type:video```
@@ -199,9 +198,9 @@ $(".cosmatt-widget").cosmattWidget({
 });
 ```
 
-## 6. DLS Embedded Items
+## 6. DLS Embedded Items (Experimental)
 
-Enables embedding of DLS resources (videos, assessments etc.) inside MD.
+Enables embedding of DLS resources (videos, assessments etc.) inside MD. This is experimental and not recommended to be used in production Apps.
 
 **Markdown Grammer**
 ```
