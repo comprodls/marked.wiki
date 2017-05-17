@@ -41,4 +41,4 @@ All the external links in markdown grammar/content will open in new window (i.e 
 
 ## 3. Grammar Updates
 
-Note: Please refer [Grammar wiki](https://github.com/comprodls/marked/wiki/comproDLS-Flavored-Markdown) for updated grammar rules.
+Note: Please refer [Grammar wiki](https://github.com/comprodls/marked/wiki/02_comproDLS-Flavored-Markdown) for updated grammar rules.
